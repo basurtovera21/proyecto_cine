@@ -1,0 +1,62 @@
+[
+    {
+        "id": "P01",
+        "titulo": "Volver al futuro",
+        "hora": "17:00",
+        "tarifa": 5.00
+    },
+    {
+        "id": "P02",
+        "titulo": "E.T., el extraterrestre",
+        "hora": "15:00",
+        "tarifa": 4.50
+    },
+    {
+        "id": "P03",
+        "titulo": "Jurassic Park",
+        "hora": "20:30",
+        "tarifa": 5.50
+    },
+    {
+        "id": "P04",
+        "titulo": "Forrest Gump",
+        "hora": "18:00",
+        "tarifa": 5.00
+    },
+    {
+        "id": "P05",
+        "titulo": "Titanic",
+        "hora": "21:00",
+        "tarifa": 6.00
+    },
+    {
+        "id": "P06",
+        "titulo": "El rey león",
+        "hora": "16:00",
+        "tarifa": 4.50
+    },
+    {
+        "id": "P07",
+        "titulo": "Rocky",
+        "hora": "19:30",
+        "tarifa": 5.00
+    },
+    {
+        "id": "P08",
+        "titulo": "Los cazafantasmas",
+        "hora": "14:30",
+        "tarifa": 4.00
+    },
+    {
+        "id": "P09",
+        "titulo": "Star Wars: Episodio IV - Una nueva esperanza",
+        "hora": "20:00",
+        "tarifa": 5.50
+    },
+    {
+        "id": "P10",
+        "titulo": "El padrino",
+        "hora": "21:30",
+        "tarifa": 6.00
+    }
+]
